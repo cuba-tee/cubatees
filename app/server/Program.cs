@@ -56,6 +56,10 @@ if (app.Environment.IsDevelopment())
     app.UseSwagger();
     app.UseSwaggerUI();
     app.MapOpenApi();
+
+    using var scope = app.Services.CreateScope();
+    var db = scope.ServiceProvider.GetRequiredService<CubaTeeDbContext>();
+    db.Database.Migrate();
 }
 
 app.UseCors();

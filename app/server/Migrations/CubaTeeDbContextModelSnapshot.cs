@@ -92,6 +92,7 @@ namespace CubaTee.API.Migrations
                         .HasColumnType("bigint");
 
                     b.Property<string>("RegularImageUrl")
+                        .IsRequired()
                         .HasColumnType("text");
 
                     b.Property<string>("ThumbnailUrl")
@@ -134,6 +135,12 @@ namespace CubaTee.API.Migrations
 
                     b.Property<int>("Color")
                         .HasColumnType("integer");
+
+                    b.Property<string>("ImageName")
+                        .HasColumnType("text");
+
+                    b.Property<string>("ImageUrl")
+                        .HasColumnType("text");
 
                     b.Property<int>("MerchandiseItemId")
                         .HasColumnType("integer");
