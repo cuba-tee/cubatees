@@ -1,0 +1,22 @@
+@CubaTees.API_HostAddress = https://localhost:7150
+
+### Create a new product
+POST {{CubaTees.API_HostAddress}}/create-merchandise
+Content-Type: application/json
+
+{
+  "name": "Havana Breeze",
+  "description": "Lightweight and breathable, the Havana Breeze is your go-to for warm days and rooftop nights. Features a relaxed fit, coconut buttons, and a bold tropical print.",
+  "priceInCents": 4200,
+  "currency": "USD",
+  "thumbnailUrl": "https://coofandy.com/cdn/shop/files/SKU-02-LightBrown_a6e420b5-f1b7-48e7-bf02-3a78e4b7d4a1_100x.jpg?v=1751355777",
+  "regularImageUrl": "https://coofandy.com/cdn/shop/files/SKU-02-LightBrown_a6e420b5-f1b7-48e7-bf02-3a78e4b7d4a1_400x.jpg?v=1751355777",
+  "largeImageUrl": "https://coofandy.com/cdn/shop/files/SKU-02-LightBrown_a6e420b5-f1b7-48e7-bf02-3a78e4b7d4a1_900x.jpg?v=1751355777",
+  "imageUrls": [
+    "https://coofandy.com/cdn/shop/files/SKU-02-LightBrown_a6e420b5-f1b7-48e7-bf02-3a78e4b7d4a1_100x.jpg?v=1751355777",
+    "https://coofandy.com/cdn/shop/files/SKU-02-LightBrown_a6e420b5-f1b7-48e7-bf02-3a78e4b7d4a1_400x.jpg?v=1751355777",
+    "https://coofandy.com/cdn/shop/files/SKU-02-LightBrown_a6e420b5-f1b7-48e7-bf02-3a78e4b7d4a1_900x.jpg?v=1751355777"
+  ],
+  "colors": [1, 2],
+  "sizes": [0, 1, 2, 3, 4]
+}
